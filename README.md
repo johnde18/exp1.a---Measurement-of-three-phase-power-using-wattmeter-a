@@ -5,7 +5,7 @@ Three phase power measurement by two wattmeter method.
 ## Procedure
 BALANCED LOAD :
 
-1. Set the 3Phase (Line to Line) voltage 100 V at frequency = 50Hz.
+1. Set the 3Phase (Line to Line) voltage 100 V at frequency = 50Hz..
 2. Set the balanced load value.
 
 3. Switch on the supply to get the meter readings and click on "Fill the Table" button to update the observation table.
